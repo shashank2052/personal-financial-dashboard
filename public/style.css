@@ -1,0 +1,71 @@
+
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+color: #333;
+margin: 0;
+padding: 0;
+}
+
+header {
+background-color: #333;
+color: white;
+padding: 1rem;
+text-align: center;
+}
+
+main {
+max-width: 900px;
+margin: 2rem auto;
+padding: 1rem;
+background-color: white;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.add-transaction, .summary, .transaction-list {
+margin-bottom: 2rem;
+}
+
+#transaction-form {
+display: flex;
+gap: 10px;
+flex-wrap: wrap;
+}
+
+#transaction-form input, #transaction-form select, #transaction-form button {
+padding: 10px;
+border: 1px solid #ddd;
+border-radius: 5px;
+}
+
+#transaction-form button {
+background-color: #5cb85c;
+color: white;
+border: none;
+cursor: pointer;
+}
+
+.summary-cards {
+display: flex;
+justify-content: space-around;
+gap: 10px;
+}
+
+.card {
+background-color: #eee;
+padding: 1rem;
+border-radius: 5px;
+text-align: center;
+flex: 1;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+}
+
+th, td {
+padding: 10px;
+border: 1px solid #ddd;
+text-align: left;
+}

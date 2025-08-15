@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Finance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Personal Finance Dashboard</h1>
+    </header>
+
+    <main>
+        <section class="add-transaction">
+            <h2>Add New Transaction</h2>
+            <form id="transaction-form">
+                <select id="type" required>
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+                <input type="number" id="amount" placeholder="Amount" required>
+                <input type="text" id="category" placeholder="Category" required>
+                <input type="text" id="description" placeholder="Description (Optional)">
+                <input type="date" id="date" required>
+                <button type="submit">Add Transaction</button>
+            </form>
+        </section>
+
+        <section class="summary">
+            <h2>Summary</h2>
+            <div id="summary-cards">
+                <div class="card">
+                    <h3>Total Income</h3>
+                    <p id="total-income">0</p>
+                </div>
+                <div class="card">
+                    <h3>Total Expenses</h3>
+                    <p id="total-expenses">0</p>
+                </div>
+                <div class="card">
+                    <h3>Net Savings</h3>
+                    <p id="net-savings">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="transaction-list">
+            <h2>Transaction History</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Category</th>
+                        <th>Description</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody id="transactions-body">
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
