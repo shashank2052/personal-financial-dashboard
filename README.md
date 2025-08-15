@@ -1,6 +1,6 @@
-Hey Git-hub,
-Personal Finance Dashboard
 Welcome to my very first full-stack project!
+
+"Personal Finance Dashboard"
 
 This is a simple web application designed to help users track their personal income and expenses. It was built as a learning exercise to understand the fundamentals of a full-stack application.
 Key Features: Add Transactions: Manually log income and expense entries.
